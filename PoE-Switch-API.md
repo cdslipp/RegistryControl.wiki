@@ -1,7 +1,7 @@
 Overview
 --------
 
-The Power over Ethernet (PoE) Status API is a SvelteKit endpoint designed to interact with a TP-Link network switch to retrieve the status of PoE on its ports. The API is part of a theatre control system for The Registry Theatre in Kitchener, Ontario. It plays a crucial role in remotely managing the power status of cameras connected to the switch, aiding in the seamless operation of theatre functionalities.
+The Power over Ethernet (PoE) Status API is a SvelteKit endpoint designed to interact with a TP-Link network switch to retrieve the status of PoE on its ports.
 
 API Endpoint: `GET /video/cameraStatus`
 ---------------------------------------
