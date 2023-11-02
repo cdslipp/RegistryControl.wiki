@@ -1,0 +1,1 @@
+You can send HTTP requests to the Sensor 3 dimmer racks
